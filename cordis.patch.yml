@@ -1,0 +1,4 @@
+- insert:
+    - id: dsh-handsfree-voice
+      name: "@local/dsh-handsfree-voice"
+      config: {}

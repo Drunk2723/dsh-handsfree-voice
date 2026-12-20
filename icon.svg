@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Hands-free voice">
+  <rect width="64" height="64" rx="15" fill="#17212b"/>
+  <path d="M23 26v-8a9 9 0 0 1 18 0v8" fill="none" stroke="#62d6c4" stroke-width="3.2" stroke-linecap="round"/>
+  <rect x="25.5" y="24" width="13" height="21" rx="6.5" fill="#62d6c4"/>
+  <path d="M19 33v3a13 13 0 0 0 26 0v-3M32 49v6M24 55h16" fill="none" stroke="#f4f7fa" stroke-width="3" stroke-linecap="round"/>
+</svg>
