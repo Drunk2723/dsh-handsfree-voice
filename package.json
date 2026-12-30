@@ -1,6 +1,6 @@
 {
   "name": "@local/dsh-handsfree-voice",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "license": "MIT",
   "description": "Always-on, operator-gated voice commands for DSH",
@@ -24,7 +24,7 @@
     "icon.svg"
   ],
   "engines": {
-    "dsh": "^0.3.0-rc.4"
+    "dsh": "^0.3.0-rc.4 || ^0.4.0-rc.2"
   },
   "dsh": {
     "bundle": {

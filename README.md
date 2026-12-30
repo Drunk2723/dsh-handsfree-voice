@@ -1,6 +1,8 @@
 # 免提语音对话 · DSH 插件
 
-为 [DeepSeek Harness（DSH）](https://github.com/deepseek-ai/deepseek-harness) 提供免提语音交互的插件。适配 **DSH 0.3.0-rc.4**，要求 `engines.dsh: ^0.3.0-rc.4`。
+为 [DeepSeek Harness（DSH）](https://github.com/deepseek-ai/deepseek-harness) 提供免提语音交互的插件。当前发布版本为 **v1.0.1**，适配 **DSH 0.3.0-rc.4** 与 **DSH 0.4.0-rc.2**，要求 `engines.dsh: ^0.3.0-rc.4 || ^0.4.0-rc.2`。
+
+> **v1.0.1 兼容性更新**：运行功能与 v1.0.0 相同，扩展 DSH 版本兼容范围以支持 0.4.0-rc.2；已在实际 DSH 0.4.0-rc.2 中验证插件加载、官方语音转写、自动提交及暂停／恢复。
 
 ## 1. 项目解决什么问题
 
@@ -26,7 +28,7 @@ DSH 官方语音转文字需要手动开始、停止录音，再把文字放进�
 
 ### 前置条件
 
-- DSH Desktop **0.3.0-rc.4**。
+- DSH Desktop **0.3.0-rc.4** 或 **0.4.0-rc.2**。
 - 保持 DSH 自带“语音输入”Bundle 启用：它提供官方麦克风界面、官方语音识别服务、识别器选择和本地模型准备。
 - 可用的实体麦克风及系统／浏览器授权。
 
